@@ -75,3 +75,16 @@ openclaw cron add \
 ```
 
 > Nota: los canales DOWN no se borran de `lista.m3u`; solo se reportan en `reports/down_report.txt` para corregir URL cuando quieras.
+
+## Canales de YouTube (C5N, TN, Crónica TV, A24, Telefe)
+
+Salen de los vivos oficiales de YouTube. El link HLS vence a las ~6 h y queda atado a la IP pública
+que lo pidió, así que se regenera solo:
+
+```bash
+python3 scripts/iptv_refresh_youtube.py --apply   # canales en config.youtube.json
+```
+
+En el servidor Docker (`/srv/apps/iptv-refresh`, carpeta `deploy/`) el crontab de `claude` lo corre
+cada 3 h y hace push a `main` con una deploy key del repo (`secrets/deploy_key` en el servidor).
+Log: `/srv/apps/iptv-refresh/logs/refresh.log`. Los links solo andan desde la red de casa.

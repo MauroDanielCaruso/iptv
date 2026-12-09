@@ -1,0 +1,29 @@
+{
+  "channels": [
+    {
+      "name": "C5N",
+      "url": "https://www.youtube.com/@c5n/live",
+      "extinf": "#EXTINF:-1 tvg-id=\"C5N.ar@SD\" tvg-logo=\"https://raw.githubusercontent.com/MauroDanielCaruso/iptv/main/assets/logos/c5n.png\" group-title=\"News\",C5N"
+    },
+    {
+      "name": "TN",
+      "url": "https://www.youtube.com/@todonoticias/live",
+      "extinf": "#EXTINF:-1 tvg-id=\"TN.ar@SD\" tvg-logo=\"https://i.imgur.com/vFwPhPS.png\" group-title=\"News\",TN"
+    },
+    {
+      "name": "Crónica TV",
+      "url": "https://www.youtube.com/@cronicatv/live",
+      "extinf": "#EXTINF:-1 tvg-id=\"CronicaTV.ar@SD\" group-title=\"News\",Crónica TV"
+    },
+    {
+      "name": "A24",
+      "url": "https://www.youtube.com/@A24com/live",
+      "extinf": "#EXTINF:-1 tvg-id=\"A24.ar@SD\" tvg-logo=\"https://i.imgur.com/LnXQkIU.png\" group-title=\"News\",A24"
+    },
+    {
+      "name": "Telefe",
+      "url": "https://www.youtube.com/@telefe/live",
+      "extinf": "#EXTINF:-1 tvg-id=\"Telefe.ar@SD\" tvg-logo=\"https://commons.wikimedia.org/wiki/Special:FilePath/Telefe_(nuevo_logo).png\" group-title=\"General\",Telefe"
+    }
+  ]
+}

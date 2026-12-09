@@ -1,0 +1,9 @@
+# Job de un solo disparo (no es un servicio): lo corre el crontab del host.
+# 0 */3 * * * cd /srv/apps/iptv-refresh && docker compose run --rm refresh >> logs/refresh.log 2>&1
+services:
+  refresh:
+    build: .
+    restart: "no"
+    volumes:
+      - ./repo:/repo
+      - ./secrets:/secrets:ro
